@@ -14,6 +14,7 @@ Serial.println(lectura);
 
 Define lectura en tu sketch e inicia Serial en setup(). La web procesa el texto en el navegador. Incluye una muestra simulada para probar sin placa. No hay conexión directa al puerto serie.
 
-Para desarrollar, abre index.html en el navegador. Ejecuta node --test para probar el lector con Node 20 o posterior.
+Para desarrollar, ejecuta python -m http.server 8000 y abre http://localhost:8000. Ejecuta node --test para probar el lector con Node 20 o posterior.
 
 Proyecto personal en desarrollo con asistencia de IA. Licencia MIT.
+
